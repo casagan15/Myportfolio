@@ -18,7 +18,7 @@ export default function AboutPage() {
             <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/10 to-transparent" />
           </div>
 
-          <div className="absolute -bottom-12 left-6 sm:left-10 md:left-12">
+          <div className="absolute -bottom-20 left-6 sm:left-10 md:left-12">
             <div className="h-24 w-24 overflow-hidden rounded-full border-4 border-[#0d0f13] bg-[#14161a] shadow-lg sm:h-28 sm:w-28 md:h-32 md:w-32">
               <img
                 src="/profile.jpg"
@@ -30,19 +30,19 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="mx-auto mt-20 max-w-6xl px-4 sm:px-6 md:px-10">
-        <div className="sm:pl-32 md:pl-40">
-          <h2 className="text-2xl font-bold text-[#111827] sm:text-3xl">John Casagan</h2>
+      <section className="mx-auto mt-16 max-w-6xl px-4 sm:mt-20 sm:px-6 md:mt-2 md:px-10">
+        <div className="pl-0 sm:pl-4 md:pl-24">
+          <h2 className="text-lg font-bold text-[#111827] sm:text-xl md:text-3xl">John Casagan</h2>
           <p className="mt-1 text-sm text-[#475569] italic sm:text-base">
             Aspiring Software Developer
           </p>
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:px-6 md:grid-cols-[1.05fr_1.25fr] md:px-10">
+      <section className="mx-auto grid max-w-6xl gap-6 sm:gap-8 px-4 py-6 sm:py-8 md:py-10 sm:px-6 md:grid-cols-[1.05fr_1.25fr] md:px-10">
         {/* About Box */}
-        <div className="flex min-h-[540px] flex-col rounded-xl bg-white p-6 shadow-md transition duration-300 hover:shadow-lg dark:bg-gray-800">
-          <h3 className="mb-4 flex items-center gap-2 text-xl font-semibold text-[#111827]">
+        <div className="flex min-h-auto md:min-h-[540px] flex-col rounded-xl bg-white p-4 sm:p-6 shadow-md transition duration-300 hover:shadow-lg dark:bg-gray-800">
+          <h3 className="mb-4 flex items-center gap-2 text-lg sm:text-xl font-semibold text-[#111827]">
             <BriefcaseBusiness
               size={20}
               className="text-[#111827]"
@@ -102,19 +102,18 @@ export default function AboutPage() {
                 Contact
               </h4>
               <ul className="space-y-3 text-gray-600 dark:text-gray-300">
-                <li className="flex items-center gap-2">
-                  <Mail
-                    size={16}
+                <li className="flex items-start gap-2">
+                  <Mail size={16}
                     className="shrink-0 text-gray-600 dark:text-gray-300"
                   />
                   <a
                     href="mailto:johncasagan23@gmail.com"
-                    className="break-all transition hover:text-black dark:hover:text-white"
+                    className="text-sm break-all transition hover:text-black dark:hover:text-white"
                   >
                     johncasagan23@gmail.com
                   </a>
                 </li>
-                <li className="flex items-center gap-2">
+                <li className="flex items-start gap-2">
                   <Phone
                     size={16}
                     className="shrink-0 text-gray-600 dark:text-gray-300"
@@ -126,7 +125,7 @@ export default function AboutPage() {
                     +63 9927934939
                   </a>
                 </li>
-                <li className="flex items-center gap-2">
+                <li className="flex items-start gap-2">
                   <MapPin
                     size={16}
                     className="mt-0.5 shrink-0 text-gray-600 dark:text-gray-300"
@@ -146,14 +145,14 @@ export default function AboutPage() {
         </div>
 
         {/* Experience Box */}
-        <div className="flex min-h-[540px] flex-col rounded-xl bg-white p-6 shadow-md transition duration-300 hover:shadow-lg dark:bg-gray-800">
-          <h3 className="mb-6 flex items-center gap-2 text-xl font-semibold text-[#111827]">
+        <div className="flex min-h-auto md:min-h-[540px] flex-col rounded-xl bg-white p-4 sm:p-6 shadow-md transition duration-300 hover:shadow-lg dark:bg-gray-800">
+          <h3 className="mb-6 flex items-center gap-2 text-lg sm:text-xl font-semibold text-[#111827]\">
             <ClipboardList size={20} className="text-[#111827]" /> Experience
           </h3>
           <div className="relative ml-4 flex-1 space-y-6 border-l-2 border-gray-300 dark:border-gray-600">
             {/* Timeline dots */}
             <div className="relative pl-6">
-              <span className="absolute -left-2.25 top-1 h-4 w-4 rounded-full border-4 border-white bg-black shadow dark:border-gray-900 dark:bg-white"></span>
+              <span className="absolute -left-2 top-1.5 h-3.5 w-3.5 rounded-full border-2 border-white bg-gray-700 shadow dark:border-gray-900 dark:bg-gray-300"></span>
               <h4 className="font-semibold text-gray-800 dark:text-gray-200">
                 IT Student – Learning Journey
               </h4>
@@ -169,7 +168,7 @@ export default function AboutPage() {
 
             {/* Other experiences */}
             <div className="relative pl-6">
-              <span className="absolute -left-1.75 top-2 h-3 w-3 rounded-full bg-gray-400 dark:bg-gray-600"></span>
+              <span className="absolute -left-2 top-1.5 h-3.5 w-3.5 rounded-full border-2 border-white bg-gray-700 shadow dark:border-gray-900 dark:bg-gray-300"></span>
               <h4 className="font-semibold text-gray-800 dark:text-gray-200">
                 First Web Project
               </h4>
@@ -182,7 +181,7 @@ export default function AboutPage() {
             </div>
 
             <div className="relative pl-6">
-              <span className="absolute -left-1.75 top-2 h-3 w-3 rounded-full bg-gray-400 dark:bg-gray-600"></span>
+              <span className="absolute -left-2 top-1.5 h-3.5 w-3.5 rounded-full border-2 border-white bg-gray-700 shadow dark:border-gray-900 dark:bg-gray-300"></span>
               <h4 className="font-semibold text-gray-800 dark:text-gray-200">
                 Improving Web Development Skills
               </h4>
@@ -197,7 +196,7 @@ export default function AboutPage() {
             </div>
 
             <div className="relative pl-6">
-              <span className="absolute -left-1.75 top-2 h-3 w-3 rounded-full bg-gray-400 dark:bg-gray-600"></span>
+              <span className="absolute -left-2 top-1.5 h-3.5 w-3.5 rounded-full border-2 border-white bg-gray-700 shadow dark:border-gray-900 dark:bg-gray-300"></span>
               <h4 className="font-semibold text-gray-800 dark:text-gray-200">
                 Ongoing Learning & Development
               </h4>

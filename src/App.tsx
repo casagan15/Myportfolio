@@ -4,9 +4,9 @@ import Footer from "./components/common/Footer";
 import Hero from "./components/home/Hero";
 import Projects from "./components/features/Projects";
 import CTA from "./components/features/CTA";
-import Skills from "./components/features/Skills";
+import TechStack from "./components/features/TechStack";
 import About from "./components/about/About";
- import Contact from "./components/contact/Contact";
+import Contact from "./components/contact/Contact";
 
 export default function App() {
   return (
@@ -28,7 +28,7 @@ export default function App() {
           
           <Route path="/about" element={<About />} /> 
           <Route path="/projects" element={<Projects />} /> 
-          <Route path="/skills" element={<Skills />} />
+          <Route path="/tech-stack" element={<TechStack />} />
           <Route path="/contact" element={<Contact />} />
         
    
